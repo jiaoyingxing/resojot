@@ -22,7 +22,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 ## 1. 概览
 
 <p align="center">
-  <img src="./assets/readme/hero-overview.png" alt="Resojot 移动端与桌面端概览" width="430" />
+  <img src="./assets/readme/hero-overview.png" alt="Resojot 移动端与桌面端概览" width="900" />
 </p>
 
 ```mermaid

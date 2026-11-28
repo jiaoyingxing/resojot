@@ -20,7 +20,7 @@ Resojot helps you record, transcribe, and organize audio in Obsidian, so spoken 
 ## 1. Overview
 
 <p align="center">
-  <img src="./assets/readme/hero-overview.png" alt="Resojot across mobile and desktop" width="430" />
+  <img src="./assets/readme/hero-overview.png" alt="Resojot across mobile and desktop" width="900" />
 </p>
 
 ```mermaid
