@@ -171,26 +171,22 @@ If the terminal is already inside the target vault, `vault=...` can be omitted. 
 
 ### 8.3 Network use disclosure
 
-| Scenario | Endpoint and purpose |
-|:---|:---|
-| Update check at startup | Queries the latest version once: `raw.githubusercontent.com` first, then `data.jsdelivr.com`, then mirrors `gh-proxy.com`, `ghfast.top`, and `wget.la` only if needed. Reads only the version number for notifications; the plugin never downloads or installs updates by itself. Updating is your choice via the official Community Plugins directory, BRAT, or GitHub Releases. |
-| Fetching speaker recognition components (Settings → Tools → Speaker recognition, manual click) | Downloads models and runtime components from this plugin's Releases page on `github.com` (about 38 MB, once per vault), with `gh-proxy.com`, `ghfast.top`, and `wget.la` as mirrors and `hf-mirror.com` for models. Sources are tried in parallel, the first to finish wins, and each file is hash-verified. |
-| One-click FunASR setup (Windows only, manual click) | Downloads the official Python runtime and FunASR installer from `www.python.org`, `bootstrap.pypa.io`, `pypi.org`, and the Tsinghua, Alibaba, USTC, and Tencent PyPI mirrors. On first local transcription, FunASR downloads its models from its official sources. |
-| Cloud transcription / cloud polish (automatic once a provider is configured) | Sends audio or text to the provider endpoint you set in Settings; no relay server is involved. See section 3 for the provider list. |
+- **Update check at startup**: Queries the latest version once. `raw.githubusercontent.com` first, then `data.jsdelivr.com`, then mirrors `gh-proxy.com`, `ghfast.top`, and `wget.la` only if needed. Reads only the version number for notifications; the plugin never downloads or installs updates by itself. Updating is your choice via the official Community Plugins directory, BRAT, or GitHub Releases.
+- **Fetching speaker recognition components** (Settings → Tools → Speaker recognition, manual click): Downloads models and runtime components from this plugin's Releases page on `github.com` (about 38 MB, once per vault), with `gh-proxy.com`, `ghfast.top`, and `wget.la` as mirrors and `hf-mirror.com` for models. Sources are tried in parallel, the first to finish wins, and each file is hash-verified.
+- **One-click FunASR setup** (Windows only, manual click): Downloads the official Python runtime and FunASR installer from `www.python.org`, `bootstrap.pypa.io`, `pypi.org`, and the Tsinghua, Alibaba, USTC, and Tencent PyPI mirrors. On first local transcription, FunASR downloads its models from its official sources.
+- **Cloud transcription / cloud polish** (automatic once a provider is configured): Sends audio or text to the provider endpoint you set in Settings; no relay server is involved. See section 3 for the provider list.
 
-Beyond the table above, the plugin connects to no other remote services: no telemetry, analytics or ads. The mirrors and fallback sources only serve the same public files, improving download success on restricted networks.
+Beyond the list above, the plugin connects to no other remote services: no telemetry, analytics or ads. The mirrors and fallback sources only serve the same public files, improving download success on restricted networks.
 
 ### 8.4 File write locations
 
-| What | Where and when |
-|:---|:---|
-| Audio files, Markdown notes, dictionary exports | Folders you configure inside the vault; written when you use the feature. |
-| Diagnostic reports | Vault root, filename starting with "Resojot 诊断报告"; only when you generate one. |
-| Transcription temp files, rolling diagnostics, Todo metadata, iOS key mirror (iOS only, after your consent) | Hidden in-vault folder `.resojot-temp/`; written when you use the feature and recreated automatically if deleted. |
-| Dictation helper (Windows, .exe) and computer-audio recording helper (macOS) | In-vault plugin folder `.obsidian/plugins/resojot/`; written on first use of dictation or computer-audio recording and on helper updates. The helpers are bundled with the plugin and hash-verified before being written. |
-| FunASR local transcription runtime | **Outside the vault**: `%LOCALAPPDATA%\Resojot\funasr-runtime` under the Windows user profile; only when you use one-click FunASR setup. Delete the folder if you stop using it. |
+- **Audio files, Markdown notes, dictionary exports**: Written to folders you configure inside the vault; when you use the feature.
+- **Diagnostic reports**: Written to the vault root, filename starting with "Resojot 诊断报告"; only when you generate one.
+- **Transcription temp files, rolling diagnostics, Todo metadata, iOS key mirror** (iOS only, after your consent): Written to the hidden in-vault folder `.resojot-temp/`; when you use the feature, and recreated automatically if deleted.
+- **Dictation helper (Windows, .exe) and computer-audio recording helper (macOS)**: Written to the in-vault plugin folder `.obsidian/plugins/resojot/`; on first use of dictation or computer-audio recording and on helper updates. The helpers are bundled with the plugin and hash-verified before being written.
+- **FunASR local transcription runtime**: Written **outside the vault** to `%LOCALAPPDATA%\Resojot\funasr-runtime` under the Windows user profile; only when you use one-click FunASR setup. Delete the folder if you stop using it.
 
-Except for the last row, everything the plugin writes stays inside your vault.
+Except for the last item above, everything the plugin writes stays inside your vault.
 
 ### 8.5 Release file note
 
