@@ -1,17 +1,19 @@
 # Resojot 应声记
 
-<p align="center">
+<p>
   <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads" />
+    <img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads&logo=github" height="24" />
   </a>
   <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Latest release" src="https://img.shields.io/github/v/release/jiaoyingxing/resojot?style=flat-square&label=Latest%20release" />
+    <img alt="Last release" src="https://img.shields.io/github/release-date/jiaoyingxing/resojot?style=flat-square&label=Last%20release&logo=github" height="24" />
   </a>
+  <img alt="Obsidian 社区插件" src="https://img.shields.io/badge/Obsidian-Community%20Plugin-7C3AED?style=flat-square&logo=obsidian&logoColor=white" height="24" />
+  <img alt="Obsidian 版本要求" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjiaoyingxing%2Fresojot%2Fmain%2Fmanifest.json&query=%24.minAppVersion&label=Obsidian&suffix=%2B&color=7C3AED&logo=obsidian&logoColor=white&style=flat-square" height="24" />
   <a href="./README.md">
-    <img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" />
+    <img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" height="24" />
   </a>
   <a href="./README-en.md">
-    <img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" />
+    <img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" height="24" />
   </a>
 </p>
 
@@ -19,23 +21,11 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 
 会议、课堂、奇思妙想，一键录好，随时翻找。
 
-## 1. 概览
-
 <p align="center">
   <img src="./assets/readme/hero-overview.png" alt="Resojot 移动端与桌面端概览" width="900" />
 </p>
 
-```mermaid
-flowchart TB
-    A["录音"]
-    B["保存音频与笔记"]
-    C["转写"]
-    D["润色、标题、待办"]
-    E["管理进度与重试"]
-    A --> B --> C --> D --> E
-```
-
-## 2. 核心功能
+## 1. 核心功能
 
 标注 🔒 的功能需要授权码，其余安装后即可使用。
 
@@ -51,7 +41,7 @@ flowchart TB
 | 图表生成 | 在转写或润色块的菜单里选「生成图表」，可选思维导图、流程图、时间线、状态图、时序图、饼图、甘特图或类图，也可以按内容自动选型；结果写成 Obsidian 直接渲染的 Mermaid 图，同型原位替换、异型按序保留。使用前需要配置可用的润色服务。 |
 | 音频队列 | 工作台显示最近的录音；音频队列集中查看每条录音的状态，失败可重试、笔记缺失可恢复、孤立附件可清理。 |
 
-## 3. 快速开始
+## 2. 快速开始
 
 **安装**（三选一）：
 
@@ -66,7 +56,7 @@ flowchart TB
 
 不配置授权码也可以使用录音、笔记，以及 5 分钟以内的普通录音和笔记音频转写、润色；电脑音频可以录制，但转写需要授权。完整边界见下方「授权与隐私」。
 
-## 4. 目前支持的服务
+## 3. 目前支持的服务
 
 | 类型 | 已支持 |
 |:---|:---|
@@ -76,7 +66,7 @@ flowchart TB
 > [!NOTE]
 > 插件授权不包含第三方云服务额度。服务是否可用、模型权限、费用和请求限制由用户配置的服务商决定。
 
-## 5. 进阶与桌面端能力
+## 4. 进阶与桌面端能力
 
 标注 🔒 的功能需要授权码，其余安装后即可使用。
 
@@ -91,11 +81,11 @@ flowchart TB
 | 已有音频 🔒 | 从当前设备导入音频、处理当前笔记里的音频，或重新转写已完成的结果。 |
 | 从 B 站链接导入 🔒 | 桌面工作台「+」→「导入音频」→「从 B 站链接导入」粘贴公开单视频的 B 站链接，确认标题、作者、时长和来源后下载音频、创建笔记，随后自动开始转写。需要本机装好 yt-dlp（ffmpeg 可选），插件只检测和调用，不代为安装；多 P 视频默认导入第 1 P，链接里带 `?p=序号` 可指定其他分 P；手机端不提供。 |
 
-## 6. 平台与版本
+## 5. 平台与版本
 
 | 能力 | 要求 |
 |:---|:---|
-| Resojot 常规功能 | Obsidian `1.11.4+`；支持 Windows、macOS、iPhone 和 Android；界面提供简体中文和 English |
+| Resojot 常规功能 | Obsidian `1.13.0+`；支持 Windows、macOS、iPhone 和 Android；界面提供简体中文和 English |
 | 多端布局 | 手机、平板、电脑各有专门设计的界面；平板和桌面多窗口下，工作台与设置页按窗口宽度自动调整。 |
 | Windows 听写 | 仅 Windows 桌面端 |
 | 电脑声音录制 | Windows 与 macOS 13+ 桌面端；macOS 15+ 可同时录制麦克风 |
@@ -103,11 +93,11 @@ flowchart TB
 | 从 B 站链接导入 | 桌面端；需要本机安装 yt-dlp，ffmpeg 可选 |
 | Resojot CLI | Obsidian 桌面端官方安装包 `1.12.7+`，并启用 Command line interface |
 
-## 7. 部分界面展示
+## 6. 部分界面展示
 
 > 下面的桌面端截图所示功能同样支持移动端；Resojot 会根据屏幕调整布局。
 
-### 7.1 桌面端截图
+### 6.1 桌面端截图
 
 **转写与润色动作菜单**<br>
 打开「AI润色」，或使用「用词纠错」、复制和删除。
@@ -130,7 +120,7 @@ flowchart TB
   <img src="./assets/readme/readme-desktop-management.png" alt="桌面端音频队列" width="900" />
 </p>
 
-### 7.2 移动端截图
+### 6.2 移动端截图
 
 | 场景 | 预览 |
 |:---|:---|
@@ -142,7 +132,7 @@ flowchart TB
 | **音频播放条操作**<br>调整播放速度、转写这段音频，或删除录音（仍被笔记引用时保留音频文件）。 | <img src="./assets/readme/readme-mobile-audio-menu.png" alt="音频播放条操作菜单" width="240" /> |
 | **移动端音频队列**<br>在手机上查看取消、无语音、笔记缺失和孤立附件等状态。 | <img src="./assets/readme/readme-mobile-management.png" alt="移动端音频队列" width="240" /> |
 
-## 8. Resojot CLI（测试功能）
+## 7. Resojot CLI（测试功能）
 
 Codex、Claude Code 等外部 Agent 可以通过官方 Obsidian CLI 调用 Resojot。Agent 可以检查当前环境和插件能力，发起或停止录音、处理 vault 中已有的音频，查询、重试或取消任务，并取得结果笔记和 artifact；也可以读取存储与润色设置、查看 FunASR 状态、读写术语词典、审计音频队列，以及预览选定录音的有限片段。
 
@@ -162,9 +152,9 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 
 终端当前目录已经是目标 vault 时，可以省略 `vault=...`。完整参数以当前版本返回的 `resojot:schema` 为准。
 
-## 9. 授权与隐私
+## 8. 授权与隐私
 
-### 9.1 授权状态
+### 8.1 授权状态
 
 | 状态 | 可用功能 |
 |:---|:---|
@@ -174,7 +164,7 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 - 获取授权码：小红书搜索 **焦应行**
 - 授权码在本地进行签名校验；授权期限与适用版本以插件「授权信息」中显示的内容为准
 
-### 9.2 数据与存储
+### 8.2 数据与存储
 
 | 数据 | 存储位置 |
 |:---|:---|
@@ -189,18 +179,18 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 > [!CAUTION]
 > 请勿公开 `.obsidian/plugins/resojot/data.json`。该文件可能包含设置、队列状态、授权状态及旧版本遗留的 provider 凭据。
 
-### 9.3 网络使用披露
+### 8.3 网络使用披露
 
 | 何时发生 | 访问哪里 | 用途 |
 |:---|:---|:---|
 | 启动时检查更新（仅查询一次版本号） | `raw.githubusercontent.com`（GitHub 原始文件，主源）；`data.jsdelivr.com`（备用）；加速镜像 `gh-proxy.com`、`ghfast.top`、`wget.la`（主源不可达时备用） | 读取 Resojot 的最新版本号，用于在有新版本时提醒你。主源成功时只发一次请求；失败才尝试备用与镜像。插件不会自行下载或安装任何更新；是否更新、如何更新，由你通过 Obsidian 官方插件目录、BRAT 或 GitHub Releases 决定。 |
 | 获取话者识别组件（设置 → 工具 → 发言人识别，手动点击） | `github.com`（本插件的 Releases 页）；加速镜像 `gh-proxy.com`、`ghfast.top`、`wget.la`；模型的备用源 `hf-mirror.com` | 下载话者识别的模型与运行组件（约 38MB，每个仓库只需下载一次）。多个来源同时尝试下载，先完成的生效；下载后会逐件校验哈希，防止内容损坏或被篡改。 |
 | 一键安装 FunASR 本地转写（仅 Windows，手动点击） | `www.python.org`、`bootstrap.pypa.io`、`pypi.org`，以及清华、阿里、中科大、腾讯的 PyPI 镜像 | 下载 Python 运行环境与 FunASR 官方安装包，全部来自官方发布源。安装完成后首次使用本地转写时，FunASR 会自行从其官方模型源下载所需的模型文件。 |
-| 云端转写 / 云端润色（配置服务商后自动进行） | 你在设置中填写的服务商接口地址 | 发送待转写的音频或待润色的文字，服务商清单见第 4 节；插件不经过任何中转服务器。 |
+| 云端转写 / 云端润色（配置服务商后自动进行） | 你在设置中填写的服务商接口地址 | 发送待转写的音频或待润色的文字，服务商清单见第 3 节；插件不经过任何中转服务器。 |
 
 除上表所列，插件不连接任何其他远程服务：没有遥测、统计上报或广告。上表中的镜像与备用源只是同一份公开文件的下载与版本查询通道，用于在网络受限时提高成功率。
 
-### 9.4 文件写入位置
+### 8.4 文件写入位置
 
 | 写入什么 | 写到哪里 | 何时 |
 |:---|:---|:---|
@@ -212,18 +202,18 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 
 除上表最后一行外，插件的一切写入都发生在你的仓库内，不写系统其他位置。
 
-### 9.5 发布文件说明
+### 8.5 发布文件说明
 
 - 插件以闭源形式分发。为保护授权机制不被破解定位，发布文件在打包时经过压缩与轻量混淆处理；这只是对授权校验逻辑的保护，不隐藏插件功能，也不收集任何数据。
 - 插件不包含第三方统计、上报或广告组件。
 
-## 10. 反馈与支持
+## 9. 反馈与支持
 
 - 部署指南、免费 API 指南与使用技巧：[Resojot 应声记知识库](https://my.feishu.cn/wiki/WvpJwybn6iOJXUkCiODcs1d0nIe)
 - Bug、可复现问题和功能建议：[GitHub Issues](https://github.com/jiaoyingxing/resojot/issues)
 - 使用交流与产品动态：小红书搜索 **焦应行**
 
-## 11. 许可
+## 10. 许可
 
 - 闭源分发，源码不公开
 - 本插件内含以下第三方开源组件，各组件保留其原始许可与版权：

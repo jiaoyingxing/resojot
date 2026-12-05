@@ -1,39 +1,29 @@
 # Resojot
 
-<p align="center">
+<p>
   <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads" />
+    <img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads&logo=github" height="24" />
   </a>
   <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Latest release" src="https://img.shields.io/github/v/release/jiaoyingxing/resojot?style=flat-square&label=Latest%20release" />
+    <img alt="Last release" src="https://img.shields.io/github/release-date/jiaoyingxing/resojot?style=flat-square&label=Last%20release&logo=github" height="24" />
   </a>
+  <img alt="Obsidian Community Plugin" src="https://img.shields.io/badge/Obsidian-Community%20Plugin-7C3AED?style=flat-square&logo=obsidian&logoColor=white" height="24" />
+  <img alt="Obsidian version requirement" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjiaoyingxing%2Fresojot%2Fmain%2Fmanifest.json&query=%24.minAppVersion&label=Obsidian&suffix=%2B&color=7C3AED&logo=obsidian&logoColor=white&style=flat-square" height="24" />
   <a href="./README.md">
-    <img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" />
+    <img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" height="24" />
   </a>
   <a href="./README-en.md">
-    <img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" />
+    <img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" height="24" />
   </a>
 </p>
 
 Resojot helps you record, transcribe, and organize audio in Obsidian, so spoken content becomes searchable, usable notes faster.
 
-## 1. Overview
-
 <p align="center">
   <img src="./assets/readme/hero-overview.png" alt="Resojot across mobile and desktop" width="900" />
 </p>
 
-```mermaid
-flowchart TB
-    A["Record"]
-    B["Save audio and note"]
-    C["Transcribe"]
-    D["Polish, title, Todos"]
-    E["Manage progress and retries"]
-    A --> B --> C --> D --> E
-```
-
-## 2. Core Capabilities
+## 1. Core Capabilities
 
 Features marked 🔒 require a license key; everything else is available right after installation.
 
@@ -49,7 +39,7 @@ Features marked 🔒 require a license key; everything else is available right a
 | Diagram generation | From the menu on a transcript or polish block, choose “Generate diagram” and pick a mind map, flowchart, timeline, state diagram, sequence diagram, pie chart, Gantt chart, or class diagram, or let Resojot choose the type automatically. The result is written as a Mermaid diagram rendered directly by Obsidian; regenerating the same type replaces it in place, while different types are kept in order. A working polish service is required. |
 | Audio queue | The Workbench shows recent recording notes; the Audio queue shows the state of each recording in one place — retry failures, recover missing notes, and clean up orphan attachments. |
 
-## 3. Quick Start
+## 2. Quick Start
 
 **Installation** (choose one):
 
@@ -64,7 +54,7 @@ Features marked 🔒 require a license key; everything else is available right a
 
 Without a license key you can still use recording and notes, and transcribe and polish ordinary recordings and note audio up to 5 minutes; computer audio can be recorded, but its transcription requires a license. See License and Privacy below for the full boundary.
 
-## 4. Supported Services
+## 3. Supported Services
 
 | Type | Supported |
 |:---|:---|
@@ -74,7 +64,7 @@ Without a license key you can still use recording and notes, and transcribe and 
 > [!NOTE]
 > A Resojot license does not include any third-party cloud service quota. Service availability, model access, costs, and request limits are determined by the provider you configure.
 
-## 5. Advanced and Desktop Capabilities
+## 4. Advanced and Desktop Capabilities
 
 Features marked 🔒 require a license key; everything else is available right after installation.
 
@@ -89,11 +79,11 @@ Features marked 🔒 require a license key; everything else is available right a
 | Existing audio 🔒 | Import audio from the current device, process audio in the current note, or re-transcribe completed results. |
 | Bilibili link import 🔒 | On desktop, open the Workbench “+” menu → “Import audio” → “Import from a Bilibili link” and paste a public single-video Bilibili link; confirm the title, author, duration, and source, and Resojot downloads the audio, creates a note, and starts transcription. Requires yt-dlp on the machine (ffmpeg optional); Resojot only detects and calls it and does not install or update it. Multi-part videos import part 1 by default; add ?p=N to the link for another part. Not available on mobile. |
 
-## 6. Platforms and Versions
+## 5. Platforms and Versions
 
 | Capability | Requirement |
 |:---|:---|
-| Standard Resojot features | Obsidian `1.11.4+`; Windows, macOS, iPhone, and Android; Simplified Chinese and English interfaces |
+| Standard Resojot features | Obsidian `1.13.0+`; Windows, macOS, iPhone, and Android; Simplified Chinese and English interfaces |
 | Multi-device layout | Phones, tablets, and computers each get a purpose-designed interface; on tablets and desktop multi-window, the Workbench and Settings adjust to the window width |
 | Windows dictation | Windows desktop only |
 | Computer-audio recording | Windows and macOS 13+ desktop; macOS 15+ can include the microphone |
@@ -101,11 +91,11 @@ Features marked 🔒 require a license key; everything else is available right a
 | Bilibili link import | Desktop; yt-dlp installed on the machine, ffmpeg optional |
 | Resojot CLI | Official Obsidian desktop installer `1.12.7+` with Command line interface enabled |
 
-## 7. Selected Interface Previews
+## 6. Selected Interface Previews
 
 > The features shown in the desktop screenshots below are also available on mobile. Resojot adapts the layout to the screen.
 
-### 7.1 Desktop Screenshots
+### 6.1 Desktop Screenshots
 
 **Transcript and polish actions**<br>
 Open “AI polish,” or use “Correct wording,” copy, and delete.
@@ -128,7 +118,7 @@ Review failure reasons, retry status, and per-recording details in one place.
   <img src="./assets/readme/readme-desktop-management.png" alt="Desktop Audio queue" width="900" />
 </p>
 
-### 7.2 Mobile Screenshots
+### 6.2 Mobile Screenshots
 
 | Scenario | Preview |
 |:---|:---|
@@ -140,7 +130,7 @@ Review failure reasons, retry status, and per-recording details in one place.
 | **Audio bar menu**<br>Adjust playback speed, transcribe this audio, or delete the recording; the audio file is kept while the note still references it. | <img src="./assets/readme/readme-mobile-audio-menu.png" alt="Audio bar action menu" width="240" /> |
 | **Mobile Audio queue**<br>Review cancelled, no-speech, missing-note, and orphan-attachment states on mobile. | <img src="./assets/readme/readme-mobile-management.png" alt="Mobile Audio queue" width="240" /> |
 
-## 8. Resojot CLI (Testing feature)
+## 7. Resojot CLI (Testing feature)
 
 Codex, Claude Code, and other external agents can call Resojot through the official Obsidian CLI. An agent can check the current environment and plugin capabilities, start or stop recordings, process existing audio in the vault, query, retry, or cancel jobs, and retrieve result notes and artifacts. It can also read storage and polish settings, inspect FunASR status, read and update the terminology dictionary, audit the Audio queue, and preview a bounded segment from a selected recording.
 
@@ -160,9 +150,9 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 
 If the terminal is already inside the target vault, `vault=...` can be omitted. Treat the current `resojot:schema` output as the source of truth for command parameters.
 
-## 9. License and Privacy
+## 8. License and Privacy
 
-### 9.1 License status
+### 8.1 License status
 
 | Status | Available features |
 |:---|:---|
@@ -172,7 +162,7 @@ If the terminal is already inside the target vault, `vault=...` can be omitted. 
 - To get a license key, search RedNote for **焦应行**
 - License keys are verified locally through signature validation; license duration and supported versions are shown in the plugin's License details
 
-### 9.2 Data and storage
+### 8.2 Data and storage
 
 | Data | Stored in |
 |:---|:---|
@@ -187,18 +177,18 @@ If the terminal is already inside the target vault, `vault=...` can be omitted. 
 > [!CAUTION]
 > Do not publish `.obsidian/plugins/resojot/data.json`. It may contain settings, queue state, license state, and legacy provider credentials from older versions.
 
-### 9.3 Network use disclosure
+### 8.3 Network use disclosure
 
 | When | Where | Purpose |
 |:---|:---|:---|
 | Update check at startup (one version lookup) | `raw.githubusercontent.com` (GitHub raw files, primary); `data.jsdelivr.com` (fallback); acceleration mirrors `gh-proxy.com`, `ghfast.top`, `wget.la` (fallbacks when the primary is unreachable) | Reads the latest Resojot version number to notify you when a new version is available. One request is sent when the primary succeeds; fallbacks and mirrors are only tried after a failure. The plugin never downloads or installs updates by itself; updating is always your call via the official Community Plugins directory, BRAT, or GitHub Releases. |
 | Fetching speaker recognition components (Settings → Tools → Speaker recognition, manual click) | `github.com` (this plugin's Releases page); acceleration mirrors `gh-proxy.com`, `ghfast.top`, `wget.la`; model fallback `hf-mirror.com` | Downloads the speaker recognition models and runtime components (about 38 MB, once per vault). Multiple sources are tried simultaneously and the first to finish wins; each file is hash-verified after download to guard against corruption or tampering. |
 | One-click FunASR local transcription setup (Windows only, manual click) | `www.python.org`, `bootstrap.pypa.io`, `pypi.org`, plus the Tsinghua, Alibaba, USTC and Tencent PyPI mirrors | Downloads the official Python runtime and FunASR's official installer. On first use, FunASR itself downloads its model files from its official model sources. |
-| Cloud transcription / cloud polish (automatic once a provider is configured) | The provider endpoint you configure in Settings | Sends audio to transcribe or text to polish; see section 4 for the provider list. The plugin never routes through any relay server. |
+| Cloud transcription / cloud polish (automatic once a provider is configured) | The provider endpoint you configure in Settings | Sends audio to transcribe or text to polish; see section 3 for the provider list. The plugin never routes through any relay server. |
 
 Beyond the table above, the plugin connects to no other remote services: no telemetry, analytics or ads. The mirrors and fallback sources only serve the same public files, improving download success on restricted networks.
 
-### 9.4 File write locations
+### 8.4 File write locations
 
 | What | Where | When |
 |:---|:---|:---|
@@ -210,18 +200,18 @@ Beyond the table above, the plugin connects to no other remote services: no tele
 
 Except for the last row, everything the plugin writes stays inside your vault.
 
-### 9.5 Release file note
+### 8.5 Release file note
 
 - The plugin is distributed as closed source. To protect the licensing mechanism from being located and cracked, release files are minified and lightly obfuscated at packaging time; this only guards the license-verification logic — it does not hide features and collects no data.
 - The plugin contains no third-party analytics, reporting or advertising components.
 
-## 10. Feedback and Support
+## 9. Feedback and Support
 
 - Setup guides, free API guides, and usage tips: [Resojot 应声记 knowledge base](https://my.feishu.cn/wiki/WvpJwybn6iOJXUkCiODcs1d0nIe)
 - Bugs, reproducible issues, and feature requests: [GitHub Issues](https://github.com/jiaoyingxing/resojot/issues)
 - Community and product updates: search RedNote for **焦应行**
 
-## 11. License
+## 10. License
 
 - Distributed as a closed-source plugin
 - This plugin includes the following third-party open-source components; each retains its original license and copyright:
