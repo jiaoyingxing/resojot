@@ -1,20 +1,12 @@
 # Resojot 应声记
 
 <p>
-  <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads&logo=github" height="24" />
-  </a>
-  <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Last release" src="https://img.shields.io/github/release-date/jiaoyingxing/resojot?style=flat-square&label=Last%20release&logo=github" height="24" />
-  </a>
-  <img alt="Obsidian 社区插件" src="https://img.shields.io/badge/Obsidian-Community%20Plugin-7C3AED?style=flat-square&logo=obsidian&logoColor=white" height="24" />
+  <a href="https://github.com/jiaoyingxing/resojot/releases"><img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads&logo=github" height="24" /></a>
+  <a href="https://github.com/jiaoyingxing/resojot/releases"><img alt="Last release" src="https://img.shields.io/github/release-date/jiaoyingxing/resojot?style=flat-square&label=Last%20release&logo=github" height="24" /></a>
+  <a href="https://community.obsidian.md/plugins/resojot"><img alt="Obsidian 社区插件" src="https://img.shields.io/badge/Obsidian-Community%20Plugin-7C3AED?style=flat-square&logo=obsidian&logoColor=white" height="24" /></a>
   <img alt="Obsidian 版本要求" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjiaoyingxing%2Fresojot%2Fmain%2Fmanifest.json&query=%24.minAppVersion&label=Obsidian&suffix=%2B&color=7C3AED&logo=obsidian&logoColor=white&style=flat-square" height="24" />
-  <a href="./README.md">
-    <img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" height="24" />
-  </a>
-  <a href="./README-en.md">
-    <img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" height="24" />
-  </a>
+  <a href="./README.md"><img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" height="24" /></a>
+  <a href="./README-en.md"><img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" height="24" /></a>
 </p>
 
 Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音内容更快变成可查、可用的笔记。
@@ -35,7 +27,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 | 自动存入笔记库 | 录音结束自动保存音频，并生成一条 Markdown 笔记：转写文本、润色正文、待办分区写进同一条笔记，生成的标题写入文件名或大纲。存到哪里、怎么命名、用什么模板，都可以设置。 |
 | 自动转写 | 配好转写服务后，录音自动转成文字。常写错的词加入词典就会自动纠正，词典可导出、在设备间迁移；一条服务失败会自动换下一条可用的。 |
 | 实时转写 🔒 | 从工作台「+」→「边录边译」→「仅转写」开始，边录边逐句出字；停止后照常保存音频、继续后续处理。 |
-| 边录边译 🔒 | 从工作台「+」→「边录边译」选一种目标语言，录音的同时逐段翻译：译文和原文成对写进笔记，可选中文、英语、日语、德语、法语、韩语、西班牙语。需要同时具备转写和润色授权；停止录音后按设置自动生成标题。 |
+| 边录边译 🔒 | 从工作台「+」→「边录边译」选一种目标语言，录音的同时逐段翻译：译文和原文成对写进笔记，可选中文、英语、日语、德语、法语、韩语、西班牙语、俄语。需要同时具备转写和润色授权；停止录音后按设置自动生成标题。 |
 | 长录音转写 🔒 | 超过 5 分钟的录音自动转写并显示进度；音频较大或转写服务需要时会自动分段。应用重开后，没转完的会接着跑，再次中断时会停下，可手动重试。 |
 | AI 润色与整理 | 转写完成后自动把口语稿整理成好读的笔记，可以生成一句话标题；提取的待办自动汇集到 Todo 笔记 🔒。也可以在笔记里随时手动润色、提取待办或纠正用词。 |
 | 图表生成 | 在转写或润色块的菜单里选「生成图表」，可选思维导图、流程图、时间线、状态图、时序图、饼图、甘特图或类图，也可以按内容自动选型；结果写成 Obsidian 直接渲染的 Mermaid 图，同型原位替换、异型按序保留。使用前需要配置可用的润色服务。 |
@@ -56,7 +48,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 
 不配置授权码也可以使用录音、笔记，以及 5 分钟以内的普通录音和笔记音频转写、润色；电脑音频可以录制，但转写需要授权。完整边界见下方「授权与隐私」。
 
-## 3. 目前支持的服务
+## 3. 支持的服务
 
 | 类型 | 已支持 |
 |:---|:---|
@@ -66,7 +58,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 > [!NOTE]
 > 插件授权不包含第三方云服务额度。服务是否可用、模型权限、费用和请求限制由用户配置的服务商决定。
 
-## 4. 进阶与桌面端能力
+## 4. 进阶与桌面端
 
 标注 🔒 的功能需要授权码，其余安装后即可使用。
 
@@ -91,9 +83,9 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 | 电脑声音录制 | Windows 与 macOS 13+ 桌面端；macOS 15+ 可同时录制麦克风 |
 | 本地 FunASR 管理 | Windows 桌面端；支持一键安装 FunASR 与运行环境，也可管理已安装的 FunASR |
 | 从 B 站链接导入 | 桌面端；需要本机安装 yt-dlp，ffmpeg 可选 |
-| Resojot CLI | Obsidian 桌面端官方安装包 `1.12.7+`，并启用 Command line interface |
+| Resojot CLI | Obsidian 桌面端 1.13.0+（插件最低版本；CLI 功能自 1.12.7+ 提供），并启用 Command line interface |
 
-## 6. 部分界面展示
+## 6. 界面预览
 
 > 下面的桌面端截图所示功能同样支持移动端；Resojot 会根据屏幕调整布局。
 
@@ -138,7 +130,7 @@ Codex、Claude Code 等外部 Agent 可以通过官方 Obsidian CLI 调用 Resoj
 
 修改设置、恢复笔记、重试任务或清理条目前，Resojot 会先生成一份精确计划；Agent 需要把计划和影响说明给用户，得到本次确认后才能提交，执行前还会重新检查对象和设置是否发生变化。
 
-- 需要 Obsidian 桌面端官方安装包 `1.12.7+`，并在 **设置 → 通用** 中启用 **Command line interface**；调用时 Obsidian 与目标 vault 需要保持打开，移动端不提供
+- 需要 Obsidian 桌面端 1.13.0+（插件最低版本），并在 **设置 → 通用** 中启用 **Command line interface**（CLI 功能本身自 1.12.7+ 提供）；调用时 Obsidian 与目标 vault 需要保持打开，移动端不提供
 - 预览没有现成转写的录音时，选定片段可能会发送到当前转写服务，并产生相应费用
 - CLI 不公开 API Key、授权码或插件内部队列；测试期间命令参数和可执行范围仍可能调整
 
@@ -181,24 +173,24 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 
 ### 8.3 网络使用披露
 
-| 何时发生 | 访问哪里 | 用途 |
-|:---|:---|:---|
-| 启动时检查更新（仅查询一次版本号） | `raw.githubusercontent.com`（GitHub 原始文件，主源）；`data.jsdelivr.com`（备用）；加速镜像 `gh-proxy.com`、`ghfast.top`、`wget.la`（主源不可达时备用） | 读取 Resojot 的最新版本号，用于在有新版本时提醒你。主源成功时只发一次请求；失败才尝试备用与镜像。插件不会自行下载或安装任何更新；是否更新、如何更新，由你通过 Obsidian 官方插件目录、BRAT 或 GitHub Releases 决定。 |
-| 获取话者识别组件（设置 → 工具 → 发言人识别，手动点击） | `github.com`（本插件的 Releases 页）；加速镜像 `gh-proxy.com`、`ghfast.top`、`wget.la`；模型的备用源 `hf-mirror.com` | 下载话者识别的模型与运行组件（约 38MB，每个仓库只需下载一次）。多个来源同时尝试下载，先完成的生效；下载后会逐件校验哈希，防止内容损坏或被篡改。 |
-| 一键安装 FunASR 本地转写（仅 Windows，手动点击） | `www.python.org`、`bootstrap.pypa.io`、`pypi.org`，以及清华、阿里、中科大、腾讯的 PyPI 镜像 | 下载 Python 运行环境与 FunASR 官方安装包，全部来自官方发布源。安装完成后首次使用本地转写时，FunASR 会自行从其官方模型源下载所需的模型文件。 |
-| 云端转写 / 云端润色（配置服务商后自动进行） | 你在设置中填写的服务商接口地址 | 发送待转写的音频或待润色的文字，服务商清单见第 3 节；插件不经过任何中转服务器。 |
+| 场景 | 访问哪里、做什么 |
+|:---|:---|
+| 启动时检查更新 | 只查询一次版本号：先访问 `raw.githubusercontent.com`，失败再试 `data.jsdelivr.com`，仍失败才用 `gh-proxy.com`、`ghfast.top`、`wget.la` 镜像。只读取最新版本号用于提醒，不会自动下载或安装更新；是否更新由你通过官方插件目录、BRAT 或 GitHub Releases 决定。 |
+| 获取话者识别组件（设置 → 工具 → 发言人识别，手动点击） | 从本插件 Releases 页（`github.com`）下载模型与运行组件（约 38MB，每个仓库一次）；主源不可用时尝试 `gh-proxy.com`、`ghfast.top`、`wget.la`，模型另有 `hf-mirror.com` 备用。多个来源并行，先完成的生效；下载后逐件校验哈希，防止内容损坏或被篡改。 |
+| 一键安装 FunASR（仅 Windows，手动点击） | 从 `www.python.org`、`bootstrap.pypa.io`、`pypi.org` 及清华、阿里、中科大、腾讯的 PyPI 镜像下载 Python 运行环境与 FunASR 官方安装包。安装后首次使用本地转写时，FunASR 会自行从官方模型源下载所需模型。 |
+| 云端转写 / 云端润色（配置服务商后自动进行） | 把待转写的音频或待润色的文字发送到你在设置中填写的服务商接口地址，不经过任何中转服务器。服务商清单见第 3 节。 |
 
 除上表所列，插件不连接任何其他远程服务：没有遥测、统计上报或广告。上表中的镜像与备用源只是同一份公开文件的下载与版本查询通道，用于在网络受限时提高成功率。
 
 ### 8.4 文件写入位置
 
-| 写入什么 | 写到哪里 | 何时 |
-|:---|:---|:---|
-| 音频文件、Markdown 笔记、词典导出 | 仓库内你设置的文件夹 | 使用对应功能时 |
-| 诊断报告 | 仓库根目录，文件名以「Resojot 诊断报告」开头 | 仅在你主动生成时 |
-| 转写临时文件、诊断滚动记录、待办元数据、iOS 密钥镜像（仅 iOS，且经你同意后写入） | 仓库内隐藏目录 `.resojot-temp/` | 使用对应功能时；删除后会在需要时自动重建 |
-| 听写辅助程序（Windows，.exe）、电脑音频录制辅助程序（macOS），内置于插件，写出前经哈希校验 | 仓库内插件目录 `.obsidian/plugins/resojot/` | 首次使用听写或电脑音频录制，以及程序更新时 |
-| FunASR 本地转写运行环境 | **仓库之外**：Windows 当前用户目录下的 `%LOCALAPPDATA%\Resojot\funasr-runtime` | 仅当你在 Windows 上使用「一键安装 FunASR」时；不再使用可直接删除该文件夹 |
+| 写入什么 | 写到哪里、何时 |
+|:---|:---|
+| 音频文件、Markdown 笔记、词典导出 | 仓库内你设置的文件夹；使用对应功能时写入。 |
+| 诊断报告 | 仓库根目录，文件名以「Resojot 诊断报告」开头；仅在你主动生成时写入。 |
+| 转写临时文件、诊断滚动记录、待办元数据、iOS 密钥镜像（仅 iOS，经你同意后写入） | 仓库内隐藏目录 `.resojot-temp/`；使用对应功能时写入，删除后会在需要时自动重建。 |
+| 听写辅助程序（Windows，.exe）、电脑音频录制辅助程序（macOS） | 仓库内插件目录 `.obsidian/plugins/resojot/`；首次使用听写或电脑音频录制、以及程序更新时写入。程序内置于插件，写出前会校验哈希。 |
+| FunASR 本地转写运行环境 | **仓库之外**：Windows 当前用户目录下的 `%LOCALAPPDATA%\Resojot\funasr-runtime`；仅在使用「一键安装 FunASR」时写入，不再使用可直接删除该文件夹。 |
 
 除上表最后一行外，插件的一切写入都发生在你的仓库内，不写系统其他位置。
 
@@ -217,9 +209,9 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 
 - 闭源分发，源码不公开
 - 本插件内含以下第三方开源组件，各组件保留其原始许可与版权：
-  - [mediabunny](https://github.com/Vanilagy/mediabunny) 1.45.2 — Mozilla Public License 2.0（MPL-2.0）。本插件未改动该库源码，构建时仅做打包与压缩；其源码可从上述上游仓库取得。
+  - [mediabunny](https://github.com/Vanilagy/mediabunny) 1.66.5 — Mozilla Public License 2.0（MPL-2.0）。本插件未改动该库源码，构建时仅做打包与压缩；其源码可从上述上游仓库取得。
   - [@noble/ed25519](https://github.com/paulmillr/noble-ed25519)、[@noble/hashes](https://github.com/paulmillr/noble-hashes) — MIT License
-  - [fflate](https://github.com/101arrowz/fflate)（裁剪的 gzip 解压实现）— MIT License，Copyright (c) Arjun Barrett
+  - [fflate](https://github.com/101arrowz/fflate) 0.8.3（vendored，裁剪的 gzip 解压实现）— MIT License，Copyright (c) Arjun Barrett
   - [onnxruntime-web](https://github.com/microsoft/onnxruntime) — MIT License，Copyright (c) Microsoft Corporation
 - MIT License 全文：
 

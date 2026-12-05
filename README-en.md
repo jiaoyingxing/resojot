@@ -1,20 +1,12 @@
 # Resojot
 
 <p>
-  <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads&logo=github" height="24" />
-  </a>
-  <a href="https://github.com/jiaoyingxing/resojot/releases">
-    <img alt="Last release" src="https://img.shields.io/github/release-date/jiaoyingxing/resojot?style=flat-square&label=Last%20release&logo=github" height="24" />
-  </a>
-  <img alt="Obsidian Community Plugin" src="https://img.shields.io/badge/Obsidian-Community%20Plugin-7C3AED?style=flat-square&logo=obsidian&logoColor=white" height="24" />
+  <a href="https://github.com/jiaoyingxing/resojot/releases"><img alt="Release downloads" src="https://img.shields.io/github/downloads/jiaoyingxing/resojot/total.svg?style=flat-square&label=Release%20downloads&logo=github" height="24" /></a>
+  <a href="https://github.com/jiaoyingxing/resojot/releases"><img alt="Last release" src="https://img.shields.io/github/release-date/jiaoyingxing/resojot?style=flat-square&label=Last%20release&logo=github" height="24" /></a>
+  <a href="https://community.obsidian.md/plugins/resojot"><img alt="Obsidian Community Plugin" src="https://img.shields.io/badge/Obsidian-Community%20Plugin-7C3AED?style=flat-square&logo=obsidian&logoColor=white" height="24" /></a>
   <img alt="Obsidian version requirement" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjiaoyingxing%2Fresojot%2Fmain%2Fmanifest.json&query=%24.minAppVersion&label=Obsidian&suffix=%2B&color=7C3AED&logo=obsidian&logoColor=white&style=flat-square" height="24" />
-  <a href="./README.md">
-    <img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" height="24" />
-  </a>
-  <a href="./README-en.md">
-    <img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" height="24" />
-  </a>
+  <a href="./README.md"><img alt="CN 中文版" src="https://img.shields.io/badge/CN-%E4%B8%AD%E6%96%87%E7%89%88-d32f2f?style=flat-square" height="24" /></a>
+  <a href="./README-en.md"><img alt="EN English" src="https://img.shields.io/badge/EN-English-2f6fed?style=flat-square" height="24" /></a>
 </p>
 
 Resojot helps you record, transcribe, and organize audio in Obsidian, so spoken content becomes searchable, usable notes faster.
@@ -33,7 +25,7 @@ Features marked 🔒 require a license key; everything else is available right a
 | Automatic note library storage | When a recording ends, the audio is saved automatically and a Markdown note is created: transcript, polished text, and Todos are written into the same note in separate sections, and the generated title is written to the file name or outline heading. Where recordings go, how they are named, and which template is used are all configurable. |
 | Automatic transcription | Once a transcription service is configured, recordings turn into text automatically. Words that often come out wrong can be added to a local dictionary and are corrected automatically afterwards; the dictionary can be exported and migrated between devices. When one service fails, Resojot automatically tries the next eligible one. |
 | Live transcription 🔒 | From the Workbench “+” menu, open “Live translation” and choose “Transcription only”; sentences appear while you speak, and after stopping the complete audio is still saved and follow-up processing continues. |
-| Live translation 🔒 | From the Workbench “+” menu, open “Live translation” and pick a target language; translation runs while you record: translated and original lines are written into the note together, with Chinese, English, Japanese, German, French, Korean, or Spanish as the target. Requires both transcription and polish licenses; a title is generated automatically when you stop. |
+| Live translation 🔒 | From the Workbench “+” menu, open “Live translation” and pick a target language; translation runs while you record: translated and original lines are written into the note together, with Chinese, English, Japanese, German, French, Korean, Spanish, or Russian as the target. Requires both transcription and polish licenses; a title is generated automatically when you stop. |
 | Long-recording transcription 🔒 | Recordings beyond 5 minutes are transcribed automatically with visible progress; Resojot segments the audio when the file is large or the service requires it. Unfinished parts resume after the app reopens; after another interruption the task stops and can be retried manually. |
 | AI polish and organization | Finished transcripts are automatically cleaned up into readable notes, with optional one-line titles; extracted Todos are collected into a Todo note 🔒 automatically. You can also polish manually, extract Todos, or correct wording from a note at any time. |
 | Diagram generation | From the menu on a transcript or polish block, choose “Generate diagram” and pick a mind map, flowchart, timeline, state diagram, sequence diagram, pie chart, Gantt chart, or class diagram, or let Resojot choose the type automatically. The result is written as a Mermaid diagram rendered directly by Obsidian; regenerating the same type replaces it in place, while different types are kept in order. A working polish service is required. |
@@ -64,7 +56,7 @@ Without a license key you can still use recording and notes, and transcribe and 
 > [!NOTE]
 > A Resojot license does not include any third-party cloud service quota. Service availability, model access, costs, and request limits are determined by the provider you configure.
 
-## 4. Advanced and Desktop Capabilities
+## 4. Advanced and Desktop
 
 Features marked 🔒 require a license key; everything else is available right after installation.
 
@@ -89,9 +81,9 @@ Features marked 🔒 require a license key; everything else is available right a
 | Computer-audio recording | Windows and macOS 13+ desktop; macOS 15+ can include the microphone |
 | Local FunASR management | Windows desktop; install FunASR with one click, including its runtime environment, or manage an installed FunASR |
 | Bilibili link import | Desktop; yt-dlp installed on the machine, ffmpeg optional |
-| Resojot CLI | Official Obsidian desktop installer `1.12.7+` with Command line interface enabled |
+| Resojot CLI | Obsidian desktop 1.13.0+ (plugin minimum; CLI itself from 1.12.7+) with Command line interface enabled |
 
-## 6. Selected Interface Previews
+## 6. Interface Previews
 
 > The features shown in the desktop screenshots below are also available on mobile. Resojot adapts the layout to the screen.
 
@@ -136,7 +128,7 @@ Codex, Claude Code, and other external agents can call Resojot through the offic
 
 Before changing settings, restoring notes, retrying tasks, or cleaning up items, Resojot generates an exact plan. The agent needs to explain the plan and impact to the user and submit it only after confirmation; before execution, Resojot checks again whether the target objects or settings have changed.
 
-- Requires the official Obsidian desktop installer `1.12.7+` with **Settings → General → Command line interface** enabled; Obsidian and the target vault must stay open while it is used, and CLI is unavailable on mobile
+- Requires Obsidian desktop 1.13.0+ (the plugin minimum) with **Settings → General → Command line interface** enabled (the CLI feature itself is available from 1.12.7+); Obsidian and the target vault must stay open while it is used, and CLI is unavailable on mobile
 - Previewing a recording without an existing transcript may send the selected segment to the current transcription service and may incur service costs
 - CLI does not expose API keys, license keys, or internal queues; its public contract and operation scope may still change during testing
 
@@ -179,24 +171,24 @@ If the terminal is already inside the target vault, `vault=...` can be omitted. 
 
 ### 8.3 Network use disclosure
 
-| When | Where | Purpose |
-|:---|:---|:---|
-| Update check at startup (one version lookup) | `raw.githubusercontent.com` (GitHub raw files, primary); `data.jsdelivr.com` (fallback); acceleration mirrors `gh-proxy.com`, `ghfast.top`, `wget.la` (fallbacks when the primary is unreachable) | Reads the latest Resojot version number to notify you when a new version is available. One request is sent when the primary succeeds; fallbacks and mirrors are only tried after a failure. The plugin never downloads or installs updates by itself; updating is always your call via the official Community Plugins directory, BRAT, or GitHub Releases. |
-| Fetching speaker recognition components (Settings → Tools → Speaker recognition, manual click) | `github.com` (this plugin's Releases page); acceleration mirrors `gh-proxy.com`, `ghfast.top`, `wget.la`; model fallback `hf-mirror.com` | Downloads the speaker recognition models and runtime components (about 38 MB, once per vault). Multiple sources are tried simultaneously and the first to finish wins; each file is hash-verified after download to guard against corruption or tampering. |
-| One-click FunASR local transcription setup (Windows only, manual click) | `www.python.org`, `bootstrap.pypa.io`, `pypi.org`, plus the Tsinghua, Alibaba, USTC and Tencent PyPI mirrors | Downloads the official Python runtime and FunASR's official installer. On first use, FunASR itself downloads its model files from its official model sources. |
-| Cloud transcription / cloud polish (automatic once a provider is configured) | The provider endpoint you configure in Settings | Sends audio to transcribe or text to polish; see section 3 for the provider list. The plugin never routes through any relay server. |
+| Scenario | Endpoint and purpose |
+|:---|:---|
+| Update check at startup | Queries the latest version once: `raw.githubusercontent.com` first, then `data.jsdelivr.com`, then mirrors `gh-proxy.com`, `ghfast.top`, and `wget.la` only if needed. Reads only the version number for notifications; the plugin never downloads or installs updates by itself. Updating is your choice via the official Community Plugins directory, BRAT, or GitHub Releases. |
+| Fetching speaker recognition components (Settings → Tools → Speaker recognition, manual click) | Downloads models and runtime components from this plugin's Releases page on `github.com` (about 38 MB, once per vault), with `gh-proxy.com`, `ghfast.top`, and `wget.la` as mirrors and `hf-mirror.com` for models. Sources are tried in parallel, the first to finish wins, and each file is hash-verified. |
+| One-click FunASR setup (Windows only, manual click) | Downloads the official Python runtime and FunASR installer from `www.python.org`, `bootstrap.pypa.io`, `pypi.org`, and the Tsinghua, Alibaba, USTC, and Tencent PyPI mirrors. On first local transcription, FunASR downloads its models from its official sources. |
+| Cloud transcription / cloud polish (automatic once a provider is configured) | Sends audio or text to the provider endpoint you set in Settings; no relay server is involved. See section 3 for the provider list. |
 
 Beyond the table above, the plugin connects to no other remote services: no telemetry, analytics or ads. The mirrors and fallback sources only serve the same public files, improving download success on restricted networks.
 
 ### 8.4 File write locations
 
-| What | Where | When |
-|:---|:---|:---|
-| Audio files, Markdown notes, dictionary exports | Folders you configure inside the vault | When using the feature |
-| Diagnostic reports | Vault root, filename starting with "Resojot 诊断报告" | Only when you generate one |
-| Transcription temp files, rolling diagnostics, Todo metadata, iOS key mirror (iOS only, written after your consent) | Hidden in-vault folder `.resojot-temp/` | When using the feature; recreated automatically if deleted |
-| Dictation helper (Windows, .exe) and computer-audio recording helper (macOS), bundled with the plugin and hash-verified before being written | In-vault plugin folder `.obsidian/plugins/resojot/` | On first use of dictation or computer-audio recording, and on helper updates |
-| FunASR local transcription runtime | **Outside the vault**: `%LOCALAPPDATA%\Resojot\funasr-runtime` under the Windows user profile | Only when you use one-click FunASR setup on Windows; delete the folder if you stop using it |
+| What | Where and when |
+|:---|:---|
+| Audio files, Markdown notes, dictionary exports | Folders you configure inside the vault; written when you use the feature. |
+| Diagnostic reports | Vault root, filename starting with "Resojot 诊断报告"; only when you generate one. |
+| Transcription temp files, rolling diagnostics, Todo metadata, iOS key mirror (iOS only, after your consent) | Hidden in-vault folder `.resojot-temp/`; written when you use the feature and recreated automatically if deleted. |
+| Dictation helper (Windows, .exe) and computer-audio recording helper (macOS) | In-vault plugin folder `.obsidian/plugins/resojot/`; written on first use of dictation or computer-audio recording and on helper updates. The helpers are bundled with the plugin and hash-verified before being written. |
+| FunASR local transcription runtime | **Outside the vault**: `%LOCALAPPDATA%\Resojot\funasr-runtime` under the Windows user profile; only when you use one-click FunASR setup. Delete the folder if you stop using it. |
 
 Except for the last row, everything the plugin writes stays inside your vault.
 
@@ -215,9 +207,9 @@ Except for the last row, everything the plugin writes stays inside your vault.
 
 - Distributed as a closed-source plugin
 - This plugin includes the following third-party open-source components; each retains its original license and copyright:
-  - [mediabunny](https://github.com/Vanilagy/mediabunny) 1.45.2 — Mozilla Public License 2.0 (MPL-2.0). The library source is not modified; the build only bundles and minifies it. Its source code is available from the upstream repository above.
+  - [mediabunny](https://github.com/Vanilagy/mediabunny) 1.66.5 — Mozilla Public License 2.0 (MPL-2.0). The library source is not modified; the build only bundles and minifies it. Its source code is available from the upstream repository above.
   - [@noble/ed25519](https://github.com/paulmillr/noble-ed25519), [@noble/hashes](https://github.com/paulmillr/noble-hashes) — MIT License
-  - [fflate](https://github.com/101arrowz/fflate) (trimmed gzip decompressor) — MIT License, Copyright (c) Arjun Barrett
+  - [fflate](https://github.com/101arrowz/fflate) 0.8.3 (vendored, trimmed gzip decompressor) — MIT License, Copyright (c) Arjun Barrett
   - [onnxruntime-web](https://github.com/microsoft/onnxruntime) — MIT License, Copyright (c) Microsoft Corporation
 - Full MIT License text:
 
