@@ -50,7 +50,7 @@ Without a license key you can still use recording and notes, and transcribe and 
 
 | Type | Supported |
 |:---|:---|
-| Transcription (ASR) | Local Transcription Service (OpenAI-compatible; Windows desktop can install or manage a FunASR setup)<br>Cloud OpenAI-compatible endpoint<br>SiliconFlow<br>Doubao ASR<br>Tencent Cloud ASR<br>Aliyun DashScope ASR<br>Xiaomi MiMo ASR<br>Cloudflare Workers AI<br>OpenAI<br>Azure Speech<br>Google Speech-to-Text<br>Google Gemini |
+| Transcription (ASR) | Local transcription (built-in engine, no separate service needed; Windows and macOS desktop, experimental on phones)<br>Cloud OpenAI-compatible endpoint<br>SiliconFlow<br>Doubao ASR<br>Tencent Cloud ASR<br>Aliyun DashScope ASR<br>Xiaomi MiMo ASR<br>Cloudflare Workers AI<br>OpenAI<br>Azure Speech<br>Google Speech-to-Text<br>Google Gemini |
 | Polish (LLM) | SiliconFlow<br>Doubao<br>Qwen<br>DeepSeek<br>Xiaomi MiMo<br>OpenCode<br>Command Code<br>OpenAI / ChatGPT<br>Gemini<br>Anthropic / Claude<br>Ollama<br>Custom OpenAI-compatible endpoint |
 
 > [!NOTE]
@@ -62,7 +62,7 @@ Features marked 🔒 require a license key; everything else is available right a
 
 | Capability | Description |
 |:---|:---|
-| Local transcription (installation, management, and enabling) 🔒 | On Windows desktop, install FunASR with one click and its runtime environment is prepared automatically; you can also use an already-installed FunASR. Models are downloaded on demand on first use. Installation, management, and enabling all require a transcription license. |
+| Local transcription (enabling, downloads, and management) 🔒 | On desktop (Windows and macOS) and on phones (iPhone, iPad, and Android; experimental), enable the built-in local transcription under Settings → More → Local transcription service: desktop uses a native engine, phones use an in-plugin engine. Engines and models download on demand on first use; enabling requires a transcription license. |
 | Journal assist | Write recordings into the current day's note already created by Daily Notes, Periodic Notes, Journals, or similar tools. Resojot finds the note and writes into it; it does not take over journal creation. |
 | Recording display | The recording indicator floats globally, so you can keep taking notes while recording: choose a top strip, a full-screen overlay, or no indicator. Regular and computer-audio recording share the same display settings. |
 | Windows dictation 🔒 | On Windows, hold a hotkey to speak and release to insert the text into the current app. Recordings can be retained per settings; failed entries return to the Audio queue. |
@@ -79,7 +79,7 @@ Features marked 🔒 require a license key; everything else is available right a
 | Multi-device layout | Phones, tablets, and computers each get a purpose-designed interface; on tablets and desktop multi-window, the Workbench and Settings adjust to the window width |
 | Windows dictation | Windows desktop only |
 | Computer-audio recording | Windows and macOS 13+ desktop; macOS 15+ can include the microphone |
-| Local FunASR management | Windows desktop; install FunASR with one click, including its runtime environment, or manage an installed FunASR |
+| Local transcription (built-in engine) | Windows and macOS desktop; iPhone, iPad, and Android (experimental); enabling and downloads require a transcription license |
 | Bilibili link import | Desktop; yt-dlp installed on the machine, ffmpeg optional |
 | Resojot CLI | Obsidian desktop 1.13.0+ (plugin minimum; CLI itself from 1.12.7+) with Command line interface enabled |
 
@@ -124,7 +124,7 @@ Review failure reasons, retry status, and per-recording details in one place.
 
 ## 7. Resojot CLI (Testing feature)
 
-Codex, Claude Code, and other external agents can call Resojot through the official Obsidian CLI. An agent can check the current environment and plugin capabilities, start or stop recordings, process existing audio in the vault, query, retry, or cancel jobs, and retrieve result notes and artifacts. It can also read storage and polish settings, inspect FunASR status, read and update the terminology dictionary, audit the Audio queue, and preview a bounded segment from a selected recording.
+Codex, Claude Code, and other external agents can call Resojot through the official Obsidian CLI. An agent can check the current environment and plugin capabilities, start or stop recordings, process existing audio in the vault, query, retry, or cancel jobs, and retrieve result notes and artifacts. It can also read storage and polish settings, inspect local transcription status, read and update the terminology dictionary, audit the Audio queue, and preview a bounded segment from a selected recording.
 
 Before changing settings, restoring notes, retrying tasks, or cleaning up items, Resojot generates an exact plan. The agent needs to explain the plan and impact to the user and submit it only after confirmation; before execution, Resojot checks again whether the target objects or settings have changed.
 
@@ -149,7 +149,7 @@ If the terminal is already inside the target vault, `vault=...` can be omitted. 
 | Status | Available features |
 |:---|:---|
 | Free | Recording (including computer audio), audio saving, basic Markdown notes and templates; transcription of ordinary recordings and note audio up to 5 minutes with automatic polish and title generation; manual polish and todo extraction on existing transcripts; using existing polish profiles. Computer audio can be recorded, but its transcription requires a license |
-| 🔒 License required | Transcribing recordings beyond 5 minutes, computer-audio and imported-audio (including Bilibili links) transcription, desktop dictation, real-time transcription, live translation, local FunASR installation, management, and enabling, Todo collection, speaker labeling, and managing polish profiles |
+| 🔒 License required | Transcribing recordings beyond 5 minutes, computer-audio and imported-audio (including Bilibili links) transcription, desktop dictation, real-time transcription, live translation, enabling local transcription and downloading its engines and models, Todo collection, speaker labeling, and managing polish profiles |
 
 - To get a license key, search RedNote for **焦应行**
 - License keys are verified locally through signature validation; license duration and supported versions are shown in the plugin's License details
@@ -173,7 +173,7 @@ If the terminal is already inside the target vault, `vault=...` can be omitted. 
 
 - **Update check at startup**: Queries the latest version once. `raw.githubusercontent.com` first, then `data.jsdelivr.com`, then mirrors `gh-proxy.com`, `ghfast.top`, and `wget.la` only if needed. Reads only the version number for notifications; the plugin never downloads or installs updates by itself. Updating is your choice via the official Community Plugins directory, BRAT, or GitHub Releases.
 - **Fetching speaker recognition components** (Settings → Tools → Speaker recognition, manual click): Downloads models and runtime components from this plugin's Releases page on `github.com` (about 38 MB, once per vault), with `gh-proxy.com`, `ghfast.top`, and `wget.la` as mirrors and `hf-mirror.com` for models. Sources are tried in parallel, the first to finish wins, and each file is hash-verified.
-- **One-click FunASR setup** (Windows only, manual click): Downloads the official Python runtime and FunASR installer from `www.python.org`, `bootstrap.pypa.io`, `pypi.org`, and the Tsinghua, Alibaba, USTC, and Tencent PyPI mirrors. On first local transcription, FunASR downloads its models from its official sources.
+- **Fetching local transcription engines and models** (Settings → More → Local transcription service, manual click): Engines download from this plugin's Releases page on `github.com`, with `gh-proxy.com` and `ghfast.top` as fallbacks; desktop models and phone language packs download from `huggingface.co`, with `hf-mirror.com` as a fallback; the runtime used for phone punctuation comes from `cdn.jsdelivr.net`. Every downloaded file is SHA-256 verified.
 - **Cloud transcription / cloud polish** (automatic once a provider is configured): Sends audio or text to the provider endpoint you set in Settings; no relay server is involved. See section 3 for the provider list.
 
 Beyond the list above, the plugin connects to no other remote services: no telemetry, analytics or ads. The mirrors and fallback sources only serve the same public files, improving download success on restricted networks.
@@ -184,9 +184,9 @@ Beyond the list above, the plugin connects to no other remote services: no telem
 - **Diagnostic reports**: Written to the vault root, filename starting with "Resojot 诊断报告"; only when you generate one.
 - **Transcription temp files, rolling diagnostics, Todo metadata, iOS key mirror** (iOS only, after your consent): Written to the hidden in-vault folder `.resojot-temp/`; when you use the feature, and recreated automatically if deleted.
 - **Dictation helper (Windows, .exe) and computer-audio recording helper (macOS)**: Written to the in-vault plugin folder `.obsidian/plugins/resojot/`; on first use of dictation or computer-audio recording and on helper updates. The helpers are bundled with the plugin and hash-verified before being written.
-- **FunASR local transcription runtime**: Written **outside the vault** to `%LOCALAPPDATA%\Resojot\funasr-runtime` under the Windows user profile; only when you use one-click FunASR setup. Delete the folder if you stop using it.
+- **Local transcription engines and models (desktop)**: Written **outside the vault** to the user data directory `%LOCALAPPDATA%\Resojot\local-asr` (Windows) or `~/Library/Application Support/Resojot/local-asr` (macOS); written when you click download in Settings, and the folder can be deleted if you remove the models or stop using them. Phone models live in the plugin's local cache and are not written to the vault.
 
-Except for the last item above, everything the plugin writes stays inside your vault.
+Except for the local transcription engines and models, everything the plugin writes stays inside your vault.
 
 ### 8.5 Release file note
 
@@ -207,6 +207,10 @@ Except for the last item above, everything the plugin writes stays inside your v
   - [@noble/ed25519](https://github.com/paulmillr/noble-ed25519), [@noble/hashes](https://github.com/paulmillr/noble-hashes) — MIT License
   - [fflate](https://github.com/101arrowz/fflate) 0.8.3 (vendored, trimmed gzip decompressor) — MIT License, Copyright (c) Arjun Barrett
   - [onnxruntime-web](https://github.com/microsoft/onnxruntime) — MIT License, Copyright (c) Microsoft Corporation
+  - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 1.13.2 — Apache License 2.0. The local transcription engine (native desktop and WASM phone builds)
+  - [ONNX Runtime](https://github.com/microsoft/onnxruntime) — MIT License, Copyright (c) Microsoft Corporation. Used by the desktop local engine and the phone punctuation runtime
+  - Local transcription models: Paraformer-zh-small (Apache-2.0, upstream iic; ONNX conversion by crazyant), CT-Transformer punctuation (Apache-2.0, upstream iic), and Moonshine tiny (MIT, Useful Sensors) — downloaded by the plugin from their publishers on first use; this repository does not redistribute the model files
+- Full licenses, sources, and modification notes for the local transcription engines and models ship with each release as `THIRD-PARTY-NOTICES.md`
 - Full MIT License text:
 
   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:

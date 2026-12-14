@@ -52,7 +52,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 
 | 类型 | 已支持 |
 |:---|:---|
-| 转写（ASR） | 本地转写服务（兼容 OpenAI 接口；Windows 桌面端可一键安装或管理 FunASR）<br>云端 OpenAI-compatible 接口<br>硅基流动<br>豆包 ASR<br>腾讯云 ASR<br>阿里云 DashScope ASR<br>小米 MiMo ASR<br>Cloudflare Workers AI<br>OpenAI<br>Azure Speech<br>Google Speech-to-Text<br>Google Gemini |
+| 转写（ASR） | 本地转写（内置引擎，无需另装服务；桌面 Windows / macOS，手机为实验性）<br>云端 OpenAI-compatible 接口<br>硅基流动<br>豆包 ASR<br>腾讯云 ASR<br>阿里云 DashScope ASR<br>小米 MiMo ASR<br>Cloudflare Workers AI<br>OpenAI<br>Azure Speech<br>Google Speech-to-Text<br>Google Gemini |
 | 润色（LLM） | 硅基流动<br>豆包<br>通义千问<br>DeepSeek<br>小米 MiMo<br>OpenCode<br>Command Code<br>OpenAI / ChatGPT<br>Gemini<br>Anthropic / Claude<br>Ollama<br>自定义 OpenAI-compatible 接口 |
 
 > [!NOTE]
@@ -64,7 +64,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 
 | 功能 | 说明 |
 |:---|:---|
-| 本地转写（安装、管理与启用）🔒 | Windows 桌面端可以一键安装 FunASR 转写程序并自动准备运行环境，也可以使用已经安装好的 FunASR；首次启用时按需下载模型。安装、管理和启用都需要转写授权。 |
+| 本地转写（启用、下载与管理）🔒 | 桌面端（Windows / macOS）与手机端（iPhone / iPad / Android，实验性）可在「设置 → 更多 → 本地转写服务」里启用内置本地转写：桌面用原生引擎，手机用插件内引擎；首次启用按需下载引擎与模型，启用需要转写授权。 |
 | 日记辅助 | 把录音写进 Daily Notes、Periodic Notes、Journals 等工具已经建好的当天日记。Resojot 负责找到日记并写入，不接管日记创建。 |
 | 录音显示 | 录音提示全局悬浮显示，录音时可以照常记笔记：可选顶部横条、全屏浮窗或不提示，普通录音和电脑声音录制共用这套设置。 |
 | 桌面听写 🔒 | Windows：按住快捷键说话，松开后文字自动输入到当前应用。录音可以按设置保留，失败的条目会回到音频队列。 |
@@ -81,7 +81,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 | 多端布局 | 手机、平板、电脑各有专门设计的界面；平板和桌面多窗口下，工作台与设置页按窗口宽度自动调整。 |
 | Windows 听写 | 仅 Windows 桌面端 |
 | 电脑声音录制 | Windows 与 macOS 13+ 桌面端；macOS 15+ 可同时录制麦克风 |
-| 本地 FunASR 管理 | Windows 桌面端；支持一键安装 FunASR 与运行环境，也可管理已安装的 FunASR |
+| 本地转写（内置引擎） | 桌面 Windows / macOS；手机 iPhone / iPad / Android（实验性）；启用与下载需要转写授权 |
 | 从 B 站链接导入 | 桌面端；需要本机安装 yt-dlp，ffmpeg 可选 |
 | Resojot CLI | Obsidian 桌面端 1.13.0+（插件最低版本；CLI 功能自 1.12.7+ 提供），并启用 Command line interface |
 
@@ -126,7 +126,7 @@ Resojot 让你在 Obsidian 里轻松完成录音、转写和整理，让语音�
 
 ## 7. Resojot CLI（测试功能）
 
-Codex、Claude Code 等外部 Agent 可以通过官方 Obsidian CLI 调用 Resojot。Agent 可以检查当前环境和插件能力，发起或停止录音、处理 vault 中已有的音频，查询、重试或取消任务，并取得结果笔记和 artifact；也可以读取存储与润色设置、查看 FunASR 状态、读写术语词典、审计音频队列，以及预览选定录音的有限片段。
+Codex、Claude Code 等外部 Agent 可以通过官方 Obsidian CLI 调用 Resojot。Agent 可以检查当前环境和插件能力，发起或停止录音、处理 vault 中已有的音频，查询、重试或取消任务，并取得结果笔记和 artifact；也可以读取存储与润色设置、查看本地转写状态、读写术语词典、审计音频队列，以及预览选定录音的有限片段。
 
 修改设置、恢复笔记、重试任务或清理条目前，Resojot 会先生成一份精确计划；Agent 需要把计划和影响说明给用户，得到本次确认后才能提交，执行前还会重新检查对象和设置是否发生变化。
 
@@ -151,7 +151,7 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 | 状态 | 可用功能 |
 |:---|:---|
 | 免费 | 录音（含电脑音频）、保存音频、基础 Markdown 笔记与模板；5 分钟以内的普通录音 / 笔记音频转写、自动润色与标题生成；对已有转写手动发起润色与提取待办；使用已有润色方案。电脑音频可以录制，转写需要授权 |
-| 🔒 需要授权 | 超过 5 分钟的录音转写、电脑音频与导入音频（含 B 站链接）的转写、桌面听写、实时转写（边录边出字）、边录边译、本地 FunASR 的安装、管理与启用、Todo 收集、话者识别（发言人补标）、润色方案的管理 |
+| 🔒 需要授权 | 超过 5 分钟的录音转写、电脑音频与导入音频（含 B 站链接）的转写、桌面听写、实时转写（边录边出字）、边录边译、本地转写的启用（含引擎与模型下载）、Todo 收集、话者识别（发言人补标）、润色方案的管理 |
 
 - 获取授权码：小红书搜索 **焦应行**
 - 授权码在本地进行签名校验；授权期限与适用版本以插件「授权信息」中显示的内容为准
@@ -175,7 +175,7 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 
 - **启动时检查更新**：只查询一次版本号。先访问 `raw.githubusercontent.com`，失败再试 `data.jsdelivr.com`，仍失败才用 `gh-proxy.com`、`ghfast.top`、`wget.la` 镜像；只读取最新版本号用于提醒，不会自动下载或安装更新。是否更新由你通过官方插件目录、BRAT 或 GitHub Releases 决定。
 - **获取话者识别组件**（设置 → 工具 → 发言人识别，手动点击）：从本插件 Releases 页（`github.com`）下载模型与运行组件（约 38MB，每个仓库一次）；主源不可用时尝试 `gh-proxy.com`、`ghfast.top`、`wget.la`，模型另有 `hf-mirror.com` 备用。多个来源并行，先完成的生效；下载后逐件校验哈希，防止内容损坏或被篡改。
-- **一键安装 FunASR**（仅 Windows，手动点击）：从 `www.python.org`、`bootstrap.pypa.io`、`pypi.org` 及清华、阿里、中科大、腾讯的 PyPI 镜像下载 Python 运行环境与 FunASR 官方安装包。安装后首次使用本地转写时，FunASR 会自行从官方模型源下载所需模型。
+- **获取本地转写引擎与模型**（设置 → 更多 → 本地转写服务，手动点击）：引擎从本插件 Releases 页（`github.com`）下载，主源不可用时尝试 `gh-proxy.com`、`ghfast.top`；桌面模型与手机语言包从 `huggingface.co` 下载，主源不可用时尝试 `hf-mirror.com`；手机标点用的运行时从 `cdn.jsdelivr.net` 获取。所有文件下载后按 SHA-256 校验。
 - **云端转写 / 云端润色**（配置服务商后自动进行）：把待转写的音频或待润色的文字发送到你在设置中填写的服务商接口地址，不经过任何中转服务器。服务商清单见第 3 节。
 
 除上面所列，插件不连接任何其他远程服务：没有遥测、统计上报或广告。上面列出的镜像与备用源只是同一份公开文件的下载与版本查询通道，用于在网络受限时提高成功率。
@@ -186,9 +186,9 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
 - **诊断报告**：写入仓库根目录，文件名以「Resojot 诊断报告」开头；仅在你主动生成时写入。
 - **转写临时文件、诊断滚动记录、待办元数据、iOS 密钥镜像**（仅 iOS，经你同意后写入）：写入仓库内隐藏目录 `.resojot-temp/`；使用对应功能时写入，删除后会在需要时自动重建。
 - **听写辅助程序（Windows，.exe）、电脑音频录制辅助程序（macOS）**：写入仓库内插件目录 `.obsidian/plugins/resojot/`；首次使用听写或电脑音频录制、以及程序更新时写入。程序内置于插件，写出前会校验哈希。
-- **FunASR 本地转写运行环境**：写入**仓库之外**的 Windows 当前用户目录 `%LOCALAPPDATA%\Resojot\funasr-runtime`；仅在使用「一键安装 FunASR」时写入，不再使用可直接删除该文件夹。
+- **本地转写引擎与模型（桌面）**：写入**仓库之外**的用户数据目录 `%LOCALAPPDATA%\Resojot\local-asr`（Windows）或 `~/Library/Application Support/Resojot/local-asr`（macOS）；在设置里点下载时写入，删模型或不再使用可直接删除该文件夹。手机端模型存在插件本地缓存，不写入仓库。
 
-除上面最后一行外，插件的一切写入都发生在你的仓库内，不写系统其他位置。
+除本地转写引擎与模型外，插件的一切写入都发生在你的仓库内，不写系统其他位置。
 
 ### 8.5 发布文件说明
 
@@ -209,6 +209,10 @@ obsidian vault="<vault-name-or-id>" resojot:schema command=resojot:process-audio
   - [@noble/ed25519](https://github.com/paulmillr/noble-ed25519)、[@noble/hashes](https://github.com/paulmillr/noble-hashes) — MIT License
   - [fflate](https://github.com/101arrowz/fflate) 0.8.3（vendored，裁剪的 gzip 解压实现）— MIT License，Copyright (c) Arjun Barrett
   - [onnxruntime-web](https://github.com/microsoft/onnxruntime) — MIT License，Copyright (c) Microsoft Corporation
+  - [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) 1.13.2 — Apache License 2.0。本地转写引擎（桌面原生与手机 WASM 构建）
+  - [ONNX Runtime](https://github.com/microsoft/onnxruntime) — MIT License，Copyright (c) Microsoft Corporation。桌面本地转写引擎与手机标点运行时
+  - 本地转写模型：Paraformer-zh-small（Apache-2.0，上游 iic；ONNX 转换 crazyant）、CT-Transformer 标点（Apache-2.0，上游 iic）、Moonshine tiny（MIT，Useful Sensors）——由插件在首次使用时从发布方下载，本仓库不再分发模型文件
+- 本地转写引擎与模型的完整许可、来源与修改声明，见每个版本 Release 附带的 `THIRD-PARTY-NOTICES.md`
 - MIT License 全文：
 
   Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
